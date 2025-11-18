@@ -1,0 +1,31 @@
+<div className="profile-info">
+          <div className="info-item">
+            <span className="info-label">ID пользователя</span>
+            <span className="info-value">{session.user.id}</span>
+          </div>
+          <div className="info-item">
+            <span className="info-label">Ваша Почта</span>
+            <span className="info-value">{session.user.email}</span>
+          </div>
+          <div className="info-item">
+            <span className="info-label">Никнейм</span>
+            <span className="info-value">-</span>
+          </div>
+          <div className="info-item">
+            <span className="info-label">ФИО</span>
+            <span className="info-value">-</span>
+          </div>
+          <div className="info-item">
+            <span className="info-label">Возраст</span>
+            <span className="info-value">-</span>
+          </div>
+          <div className="info-item">
+            <span className="info-label">Номер телефона</span>
+            <span className="info-value">-</span>
+          </div>
+          <div className="info-item">
+            <span className="info-label">Статус</span>
+            <span className="info-value">-</span>
+          </div>
+        </div>
+      )}
